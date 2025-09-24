@@ -1,0 +1,12 @@
+id,name,age,gender,country,date,score
+1,Alice,25.0,Female,india,12-05-2022,85.0
+2,Bob,,Male,India,2022/06/15,90.0
+3,Charlie,30.0,M,USA,15-07-22,78.0
+4,David,29.0,male,usa,2022-08-01,88.0
+5,Eva,35.0,FEMALE,United States,01-09-2022,92.0
+6,Frank,40.0,,U.S.A.,2022/10/10,95.0
+7,Grace,27.0,F,India,2022-11-05,
+7,Grace,27.0,F,India,2022-11-05,
+8,Henry,22.0,Male,india,11-12-22,80.0
+9,Ivy,,Female,INDIA,2022-12-25,85.0
+10,Jack,28.0,Male,Uk,25/12/2022,
